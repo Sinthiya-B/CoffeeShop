@@ -1,0 +1,65 @@
+body {
+    background-color:rgb(185, 185, 139);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+h1 {
+    color: rgb(83, 5, 5);
+    text-align: center;
+}
+
+a {
+    font-size: medium;
+    font-weight: bold;
+}
+
+a:hover{
+    color: rgb(91, 14, 14);
+}
+
+.page-container {
+    background-color: rgb(178, 171, 163);
+    width:auto;
+    margin: 10px;
+    padding: 12px;
+    border-style: solid;
+    border-color: rgb(77, 46, 8);
+    border-radius: 1%;
+}
+
+.form-label-required::after {
+    content: ' *';
+    color: rgb(160, 23, 23);
+}
+
+.choice-group {
+    margin:12px;
+}
+
+.submit {
+    color: white;
+    background-color:darkred;
+    padding:7px;
+    border-radius: 5%;
+}
+
+.submit:hover {
+    color: darkblue;
+}
+
+.submit:active {
+    color: rgba(35, 151, 205, 0.868);
+}
+
+form {
+    width: 100%;
+}
+@media (max-width:600px) {
+    .form-label,.form-label-required {
+        flex-wrap: wrap;
+        margin-bottom: 5px;
+        gap: 5px;
+    }
+}
+
+
