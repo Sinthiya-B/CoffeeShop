@@ -1,2 +1,2 @@
 # CoffeeShop
-This is a webpage created for practicing vanilla we stack
+This is a webpage created for practicing vanilla web stack
